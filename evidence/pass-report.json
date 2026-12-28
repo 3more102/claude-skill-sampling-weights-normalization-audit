@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "groups": [
+    {
+      "id": "first",
+      "status": "PASS",
+      "codes": [
+        "EXACT_SUM_MATCH"
+      ],
+      "target": "1",
+      "known_sum": "1",
+      "remaining_to_target": "0",
+      "expected_count": 3,
+      "known_count": 3,
+      "missing_members": [],
+      "unknown_members": []
+    },
+    {
+      "id": "second",
+      "status": "PASS",
+      "codes": [
+        "EXACT_SUM_MATCH"
+      ],
+      "target": "100",
+      "known_sum": "100",
+      "remaining_to_target": "0",
+      "expected_count": 2,
+      "known_count": 2,
+      "missing_members": [],
+      "unknown_members": []
+    }
+  ]
+}

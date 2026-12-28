@@ -1,0 +1,36 @@
+{
+  "status": "FAIL",
+  "groups": [
+    {
+      "id": "first",
+      "status": "FAIL",
+      "codes": [
+        "MISSING_OR_UNKNOWN_MEMBERS",
+        "SUM_EXCEEDS_TARGET"
+      ],
+      "target": "1",
+      "known_sum": "1.000000000001",
+      "remaining_to_target": "-0.000000000001",
+      "expected_count": 3,
+      "known_count": 2,
+      "missing_members": [],
+      "unknown_members": [
+        "c"
+      ]
+    },
+    {
+      "id": "second",
+      "status": "PASS",
+      "codes": [
+        "EXACT_SUM_MATCH"
+      ],
+      "target": "100",
+      "known_sum": "100",
+      "remaining_to_target": "0",
+      "expected_count": 2,
+      "known_count": 2,
+      "missing_members": [],
+      "unknown_members": []
+    }
+  ]
+}

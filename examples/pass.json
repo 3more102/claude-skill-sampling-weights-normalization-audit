@@ -1,0 +1,1 @@
+{"schema_version":1,"groups":[{"id":"first","target":"1","expected_members":["a","b","c"],"weights":[{"id":"a","weight":"0.333333333333"},{"id":"b","weight":"0.666666666667"},{"id":"c","weight":"0"}]},{"id":"second","target":"100","expected_members":["d","e"],"weights":[{"id":"d","weight":"25.125"},{"id":"e","weight":"74.875"}]}]}
